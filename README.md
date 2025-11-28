@@ -1,4 +1,4 @@
-# Shai-Hulud GitLab NPM Scanner
+# Shai-Hulud Repository Scanner
 
 This is a command-line interface (CLI) tool to scan GitLab projects or local repositories for forbidden npm packages and other project anomalies like missing lock files.
 
